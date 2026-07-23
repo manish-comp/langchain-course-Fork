@@ -10,6 +10,9 @@ install:
 run:
 	uv run python main.py
 
+makeenv:
+	ln -s '/Users/manish/Library/CloudStorage/Dropbox/python env file/dot.env' ./.env
+
 clo:
 	curl http://mmbp.local:11434
 
